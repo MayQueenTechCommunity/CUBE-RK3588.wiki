@@ -1,7 +1,7 @@
 #### Instruction
 
 * Setup instruction
-    * [22.04](#)
+    * [22.04](https://github.com/MayQueenTechCommunity/CUBE-RK3588/wiki/Ubuntu-Zone/Ubuntu-22.04)
  
 ----
 #### Demo Images
