@@ -1,4 +1,4 @@
-# Ubuntu 22.04 LTS Instruction for the PAZNER-PLUS
+# Ubuntu 22.04 LTS Instruction for the CUBE-RK3588
 
 ![](https://img.shields.io/badge/Release-v4.0-green.svg)
 ![](https://img.shields.io/badge/License-GPL3.0-orange.svg)
