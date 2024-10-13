@@ -8,7 +8,7 @@
 |Feature||
 |---|---|
 |System|Ubuntu 22.04 LTS|
-|Display|Gnome Desktop 43 <br> X11 framework 1.21.1.4<br> GPU acceleration Mesa-23.0.0 (Panfrost 3.3) <br> VPU Gstreamer 1.20.3|
+|Display|Gnome Desktop 42.9 <br> X11 framework 1.21.1.4<br> GPU acceleration Mesa-23.0.0 (Panfrost 3.3) <br> VPU Gstreamer 1.20.3|
 |Browser|Chromium-x11 114.0.5735.35 |
 |Wireless|WiFi6 STA/AP mode <br> Bluetooth BR/EDR<br> Bluetooth LE|
 |Nerual Network|NPU with RKNN:Tensorflow-Lite|
