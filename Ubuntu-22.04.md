@@ -21,3 +21,29 @@
 
 ****
 ## Flashing images
+
+Press the download link of demo image from Ubuntu zone, Or compiled our source code from github to generate image file.
+
+### Step 1
+Extract the zip file of the archive.
+
+### Step 2
+Preparing a USB type-C cable, connect to the target board from host PC.
+  
+### Step 3
+Reboot into "Serial Download Mode" (In Rockchip world, it called MASKROM mode): press `SW1` download key and plug-in the power adapter, then board will go to MASKROM Mode.
+
+### Step 4
+Host PC side should be got board information for download mode, then you can issue commands to flash images in image folder which extract zip file one
+B675-UBUNTU-2204-R001\AndroidTool\RKDevTool_Release_v2.84
+UUU way
+
+    Ubuntu host:
+    $ cd <image folder>
+    $ checking imx-image-full-wafer-imx8mp-<date>.rootfs.wic image file is exist
+    $ sudo uuu -b emmc_all imx-boot-wafer-imx8mp-sd.bin-flash_evk imx-image-full-wafer-imx8mp-<date>.rootfs.wic
+
+    Note that if your image was compiled by host PC, please extract the image inside the zst file first
+    $ sudo apt install zstd
+    $ zstd -d imx-image-full-wafer-imx8mp-20230926053708.rootfs.wic.zst 
+    imx-image-full-wafer-imx8mp-20230926053708.rootfs.wic.zst: 8049913856 bytes
