@@ -34,16 +34,21 @@ Preparing a USB type-C cable, connect to the target board from host PC.
 Reboot into "Serial Download Mode" (In Rockchip world, it called MASKROM mode): press `SW1` download key and plug-in the power adapter, then board will go to MASKROM Mode.
 
 ### Step 4
-Host PC side should be got board information for download mode, then you can issue commands to flash images in image folder which extract zip file one
-B675-UBUNTU-2204-R001\AndroidTool\RKDevTool_Release_v2.84
-UUU way
+Open the windows based flash tool as follows extracted path:
+B675-UBUNTU-2204-R001\AndroidTool\RKDevTool_Release_v2.84\RKDevTool.exe
 
-    Ubuntu host:
-    $ cd <image folder>
-    $ checking imx-image-full-wafer-imx8mp-<date>.rootfs.wic image file is exist
-    $ sudo uuu -b emmc_all imx-boot-wafer-imx8mp-sd.bin-flash_evk imx-image-full-wafer-imx8mp-<date>.rootfs.wic
+If Step3 has no any problem, flash tool will showing "Discover a MASKROM device".
+Then click the label 'two' with red color as below picture and into "Update Firmware" page.
 
-    Note that if your image was compiled by host PC, please extract the image inside the zst file first
-    $ sudo apt install zstd
-    $ zstd -d imx-image-full-wafer-imx8mp-20230926053708.rootfs.wic.zst 
-    imx-image-full-wafer-imx8mp-20230926053708.rootfs.wic.zst: 8049913856 bytes
+![image](https://github.com/user-attachments/assets/0c6e1f2c-6862-480d-8ef9-b9cba8a1665c)
+
+
+### Step 5
+
+Follows the steps with red color, click the "Firmware" to choose the target Ubuntu image file first, then click "Upgrade" to start flash the image to CUBE-RK3588, then observing the right side, waiting for flash progress reach to 100 percent, the flash tool will trigger reboot and the status will be chagned from MASKROM mode to normal mode, the board will auto boot into Ubuntu OS.
+
+![image](https://github.com/user-attachments/assets/0a60ff1f-416c-4edb-b174-752eda914d60)
+
+### Step 6
+
+Note that first boot need config the username, password and time-zone relate information first, please connected HDMI1 first and start to set the information (HDMI1 is the one below on the board).
